@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "name": "Forninho da Didi",
+    "tagline": "Massa douradinha. Recheio generoso. Sabor de carinho.",
+    "whatsapp": "",
+    "instagram": "",
+    "location": "",
+    "hours": "",
+    "announcement": "Escolha seus favoritos e combine sua encomenda pelo WhatsApp.",
+    "acceptingOrders": true,
+    "deliveryEnabled": true,
+    "pickupEnabled": true
+  },
+  "categories": [
+    {
+      "id": "salgadas",
+      "name": "Empadas salgadas"
+    },
+    {
+      "id": "doces",
+      "name": "Empadas doces"
+    },
+    {
+      "id": "combos",
+      "name": "Combos"
+    }
+  ],
+  "products": [
+    {
+      "id": "carne-seca",
+      "name": "Empada de carne seca",
+      "description": "O sabor marcante da carne seca em uma massa douradinha.",
+      "categoryId": "salgadas",
+      "weight": "250 g",
+      "priceCents": null,
+      "image": "/images/carne-seca.jpeg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "camarao",
+      "name": "Empada de camarão",
+      "description": "Uma opção especial para deixar a pausa ainda mais gostosa.",
+      "categoryId": "salgadas",
+      "weight": "250 g",
+      "priceCents": null,
+      "image": "/images/camarao.jpeg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "chocolate-avela",
+      "name": "Chocolate com avelã",
+      "description": "Chocolate com avelã e chocolate ao leite. Um carinho em forma de empada.",
+      "categoryId": "doces",
+      "weight": "",
+      "priceCents": null,
+      "image": "/images/chocolate.jpeg",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "combo-chocolate",
+      "name": "Pausa doce",
+      "description": "Empada de chocolate com avelã + Coca-Cola 350 ml.",
+      "categoryId": "combos",
+      "weight": "",
+      "priceCents": null,
+      "image": "/images/combo-doce.jpeg",
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": "combo-camarao",
+      "name": "Pausa salgada",
+      "description": "Empada de camarão 250 g + Coca-Cola 350 ml.",
+      "categoryId": "combos",
+      "weight": "",
+      "priceCents": null,
+      "image": "/images/combo-camarao.jpeg",
+      "featured": false,
+      "available": true
+    }
+  ]
+}

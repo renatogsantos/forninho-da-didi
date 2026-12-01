@@ -1,0 +1,4 @@
+import Link from "next/link";
+export default function Privacy() {
+  return <main className="simple-page prose"><Link href="/">← Voltar ao cardápio</Link><h1>Privacidade, com clareza.</h1><p>A sacola é guardada somente neste navegador para você continuar sua escolha. Nome, endereço e observações são usados apenas para montar a mensagem de encomenda e não são gravados no repositório do site.</p><p>Ao escolher continuar no WhatsApp, você abre uma conversa com a loja e decide enviar a mensagem. A confirmação da encomenda, o pagamento e a combinação de entrega acontecem nessa conversa, sujeitos às políticas do WhatsApp.</p><p>O painel usa um cookie essencial de sessão. Não incluímos ferramentas de publicidade ou análise de navegação. Evite colocar dados pessoais no catálogo público.</p><p>Para dúvidas ou solicitações sobre uma encomenda, use o canal de atendimento configurado no cardápio.</p></main>;
+}
